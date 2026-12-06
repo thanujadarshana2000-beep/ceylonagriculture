@@ -18,9 +18,28 @@ box-sizing:border-box;
 font-family:'Poppins','Noto Sans Sinhala',sans-serif;
 }
 
-body{
-background:#f8f8f8;
-}
+/* Background image layer */
+
+.article-hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:-2;
+
+    background-image:
+        linear-gradient(
+            rgba(0,45,28,.58),
+            rgba(0,15,8,.78)
+        ),
+        var(
+            --hero-image,
+            url("https://images.unsplash.com/photo-1536633795327-2f48e47b4c4c?auto=format&fit=crop&w=1800&q=85")
+        );
+
 
 /* Hero Section */
 
